@@ -26,10 +26,10 @@ npm start
 
 This example uses EthersJS to:
 
-- Connect to Ethereum mainnet via Alchemy RPC
+- Connect to Ethereum mainnet via RPC
 - Create a contract instance for the ERC20 token
 - Use event filters to find Transfer events between specific addresses
-- Scan the last 1000 blocks for matching events
+- Scan the last 10 blocks for matching events
 - Display transfer details including transaction hash, block number, and token amounts
 
 The example uses the USDC contract (0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48) by default and scans for transfers between the specified sender and receiver addresses.
