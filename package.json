@@ -1,0 +1,13 @@
+{
+  "name": "example-get-transactions",
+  "version": "1.0.0",
+  "description": "Minimal example of getting ERC20 token transfer events using EthersJS",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ethers": "^5.7.2"
+  }
+}
